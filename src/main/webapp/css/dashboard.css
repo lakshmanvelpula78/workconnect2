@@ -1,0 +1,152 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    height: 75px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #1466db;
+}
+
+.logout {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.sidebar {
+    width: 230px;
+    background: #142e4e;
+    position: fixed;
+    top: 75px;
+    bottom: 0;
+    color: white;
+    padding: 25px 15px;
+}
+
+.sidebar h3 {
+    margin-bottom: 30px;
+}
+
+.sidebar a,
+.sidebar span {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+}
+
+.sidebar span {
+    opacity: 0.65;
+}
+
+.sidebar a:hover {
+    background: #1466db;
+}
+
+main {
+    margin-left: 230px;
+    padding: 30px;
+}
+
+.welcome {
+    background: linear-gradient(120deg, #12335c, #176bce);
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.welcome p {
+    margin-top: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.card h3 {
+    font-size: 16px;
+    color: #64748b;
+}
+
+.card h1 {
+    color: #1466db;
+    margin-top: 20px;
+}
+
+.profile-section {
+    background: white;
+    margin-top: 30px;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.profile-section p {
+    margin-top: 15px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+@media (max-width: 1000px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: static;
+        width: 100%;
+    }
+
+    main {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+}

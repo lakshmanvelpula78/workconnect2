@@ -1,0 +1,199 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #1466db;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    margin: 0;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.booking-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    overflow-wrap: anywhere;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+.card-header h3 {
+    margin: 0;
+}
+
+.profession {
+    color: #1466db;
+    font-weight: bold;
+}
+
+.status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    background: #e2e8f0;
+}
+
+.PENDING {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.ACCEPTED {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.REJECTED {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.CANCELLED {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.IN_PROGRESS {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.COMPLETED {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.amount {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1466db;
+    margin: 20px 0;
+}
+
+.cancel-btn {
+    width: 100%;
+    padding: 13px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.cancel-btn:hover {
+    background: #b91c1c;
+}
+
+.pending-message {
+    color: #92400e;
+}
+
+.accepted-message {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.rejected-message {
+    color: #dc2626;
+}
+
+.success {
+    background: #dcfce7;
+    color: #166534;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.browse-btn {
+    display: inline-block;
+    background: #1466db;
+    color: white;
+    padding: 13px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+.review-btn {
+    display: block;
+    text-align: center;
+    padding: 13px;
+    background: #1466db;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.review-btn:hover {
+    background: #104fae;
+}
+.pay-btn {
+    display: block;
+    text-align: center;
+    background: #16a34a;
+    color: white;
+    padding: 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.pay-btn:hover {
+    background: #15803d;
+}

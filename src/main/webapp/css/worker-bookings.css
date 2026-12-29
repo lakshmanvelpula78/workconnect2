@@ -1,0 +1,179 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #1466db;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    margin: 0;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.booking-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    overflow-wrap: anywhere;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+.card-header h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    background: #e2e8f0;
+}
+
+.PENDING {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.ACCEPTED {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.REJECTED {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.COMPLETED {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.amount {
+    font-size: 28px;
+    font-weight: bold;
+    color: #15803d;
+    margin: 20px 0;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+}
+
+.actions button {
+    flex: 1;
+    border: none;
+    color: white;
+    padding: 13px;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.accept-btn {
+    background: #16a34a;
+}
+
+.reject-btn {
+    background: #dc2626;
+}
+
+.actions button:hover {
+    opacity: 0.85;
+}
+
+.success {
+    background: #dcfce7;
+    color: #166534;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.empty {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+.start-btn {
+    background: #1466db;
+    color: white;
+}
+
+.complete-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.IN_PROGRESS {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.COMPLETED {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.CANCELLED {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.completed-message {
+    color: #15803d;
+    font-weight: bold;
+    text-align: center;
+    background: #dcfce7;
+    padding: 12px;
+    border-radius: 8px;
+}
